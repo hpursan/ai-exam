@@ -1,0 +1,11 @@
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/AiExamApplication.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/config/SecurityConfig.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/controller/ApiKeyFilter.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/controller/PaperController.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/model/ExamPaper.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/model/LegalStatus.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/model/Question.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/repository/SyntheticPaperRepository.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/service/AiService.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/service/AiSolutionService.java
+/Users/himaschalpursan/personal/mvp-ai-exam/ai-exam/src/main/java/com/hp/ai_exam/service/EmailService.java

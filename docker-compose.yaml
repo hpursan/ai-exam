@@ -1,0 +1,15 @@
+version: "3.8"
+services:
+  ai-exam:
+    build: .
+    container_name: ai-exam-service
+    ports:
+      - "9090:9090"
+    environment:
+      - APP_API_KEY=dev-secret-key
+    networks:
+      - ai_exam_net
+
+networks:
+  ai_exam_net:
+    driver: bridge

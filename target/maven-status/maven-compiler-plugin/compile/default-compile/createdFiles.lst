@@ -1,0 +1,12 @@
+com/hp/ai_exam/repository/SyntheticPaperRepository.class
+com/hp/ai_exam/controller/PaperController.class
+com/hp/ai_exam/AiExamApplication.class
+com/hp/ai_exam/config/SecurityConfig.class
+com/hp/ai_exam/service/AiSolutionService.class
+com/hp/ai_exam/model/ExamPaper.class
+com/hp/ai_exam/service/EmailService.class
+com/hp/ai_exam/repository/SyntheticPaperRepository$1.class
+com/hp/ai_exam/service/AiService.class
+com/hp/ai_exam/model/Question.class
+com/hp/ai_exam/model/LegalStatus.class
+com/hp/ai_exam/controller/ApiKeyFilter.class
